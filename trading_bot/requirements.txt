@@ -1,0 +1,7 @@
+# ── Runtime dependencies ─────────────────────────────────────────────────────
+# requests: HTTP library used to call the Binance REST API
+requests>=2.31.0
+
+# ── Development / testing (optional) ─────────────────────────────────────────
+# pytest: run tests with `pytest`
+pytest>=7.4.0

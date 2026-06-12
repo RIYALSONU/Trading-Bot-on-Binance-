@@ -1,0 +1,92 @@
+[2026-06-11 11:31:04] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:31:04] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:31:04] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:37:48] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:37:48] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:37:48] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:44:59] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:44:59] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:44:59] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:44:59] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 11:44:59] [INFO    ] client.py:66 → BinanceClient initialised (Testnet: https://testnet.binancefuture.com)
+[2026-06-11 11:44:59] [DEBUG   ] client.py:140 → GET https://testnet.binancefuture.com/fapi/v1/ping | params: None
+[2026-06-11 11:45:01] [INFO    ] client.py:158 → Binance Testnet ping: OK ✓
+[2026-06-11 11:46:55] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:46:55] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:46:55] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 11:46:55] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 11:46:55] [INFO    ] client.py:66 → BinanceClient initialised (Testnet: https://testnet.binancefuture.com)
+[2026-06-11 11:46:55] [INFO    ] orders.py:150 → Validating order inputs…
+[2026-06-11 11:46:55] [INFO    ] orders.py:180 → Sending order: BUY MARKET BTCUSDT qty=0.01
+[2026-06-11 11:46:55] [INFO    ] client.py:214 → Placing BUY MARKET order → BTCUSDT qty=0.01 price=MARKET
+[2026-06-11 11:46:55] [DEBUG   ] client.py:103 → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1781158615704}
+[2026-06-11 11:46:57] [DEBUG   ] client.py:116 → Response HTTP 401: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+[2026-06-11 11:46:57] [ERROR   ] client.py:130 → Binance API error -2015: Invalid API-key, IP, or permissions for action
+[2026-06-11 11:46:57] [ERROR   ] orders.py:194 → Order placement failed: Binance API error [-2015]: Invalid API-key, IP, or permissions for action
+[2026-06-11 12:04:10] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:04:10] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:04:10] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:04:10] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 12:04:10] [INFO    ] client.py:52 → BinanceClient initialised (Testnet: https://testnet.binance.vision)
+[2026-06-11 12:04:10] [DEBUG   ] client.py:105 → GET https://testnet.binance.vision/api/v3/ping | params: None
+[2026-06-11 12:04:12] [INFO    ] client.py:118 → Binance Testnet ping: OK ✓
+[2026-06-11 12:04:21] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:04:21] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:04:21] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:04:21] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 12:04:21] [INFO    ] client.py:52 → BinanceClient initialised (Testnet: https://testnet.binance.vision)
+[2026-06-11 12:04:21] [INFO    ] orders.py:150 → Validating order inputs…
+[2026-06-11 12:04:21] [INFO    ] orders.py:180 → Sending order: BUY MARKET BTCUSDT qty=0.01
+[2026-06-11 12:04:21] [INFO    ] client.py:171 → Placing BUY MARKET order → BTCUSDT qty=0.01 price=MARKET
+[2026-06-11 12:04:21] [DEBUG   ] client.py:71 → POST https://testnet.binance.vision/api/v3/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1781159661622}
+[2026-06-11 12:04:22] [DEBUG   ] client.py:85 → Response HTTP 200: {"symbol":"BTCUSDT","orderId":3329087,"orderListId":-1,"clientOrderId":"3wZVkJTgbkQEfVliPh1Y02","transactTime":1781159663032,"price":"0.00000000","origQty":"0.01000000","executedQty":"0.01000000","origQuoteOrderQty":"0.00000000","cummulativeQuoteQty":"629.31010000","status":"FILLED","timeInForce":"GTC","type":"MARKET","side":"BUY","workingTime":1781159663032,"fills":[{"price":"62931.01000000","qty":"0.01000000","commission":"0.00000000","commissionAsset":"BTC","tradeId":1003676}],"selfTradePreve
+[2026-06-11 12:04:22] [INFO    ] client.py:177 → Order placed successfully. orderId=3329087 status=FILLED
+[2026-06-11 12:04:22] [INFO    ] orders.py:199 → Order response: {'symbol': 'BTCUSDT', 'orderId': 3329087, 'orderListId': -1, 'clientOrderId': '3wZVkJTgbkQEfVliPh1Y02', 'transactTime': 1781159663032, 'price': '0.00000000', 'origQty': '0.01000000', 'executedQty': '0.01000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '629.31010000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'workingTime': 1781159663032, 'fills': [{'price': '62931.01000000', 'qty': '0.01000000', 'commission': '0.00000000', 'commissionAsset': 'BTC', 'tradeId': 1003676}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+[2026-06-11 12:05:33] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:33] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:33] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:33] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 12:05:33] [INFO    ] client.py:52 → BinanceClient initialised (Testnet: https://testnet.binance.vision)
+[2026-06-11 12:05:33] [INFO    ] orders.py:150 → Validating order inputs…
+[2026-06-11 12:05:33] [INFO    ] orders.py:180 → Sending order: SELL LIMIT BTCUSDT qty=0.01
+[2026-06-11 12:05:33] [INFO    ] client.py:171 → Placing SELL LIMIT order → BTCUSDT qty=0.01 price=70000.0
+[2026-06-11 12:05:33] [DEBUG   ] client.py:71 → POST https://testnet.binance.vision/api/v3/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1781159733517}
+[2026-06-11 12:05:34] [DEBUG   ] client.py:85 → Response HTTP 200: {"symbol":"BTCUSDT","orderId":3329388,"orderListId":-1,"clientOrderId":"XIKWNA31hqIOoRJRtZ5ZKD","transactTime":1781159735084,"price":"70000.00000000","origQty":"0.01000000","executedQty":"0.00000000","origQuoteOrderQty":"0.00000000","cummulativeQuoteQty":"0.00000000","status":"NEW","timeInForce":"GTC","type":"LIMIT","side":"SELL","workingTime":1781159735084,"fills":[],"selfTradePreventionMode":"EXPIRE_MAKER"}
+[2026-06-11 12:05:34] [INFO    ] client.py:177 → Order placed successfully. orderId=3329388 status=NEW
+[2026-06-11 12:05:34] [INFO    ] orders.py:199 → Order response: {'symbol': 'BTCUSDT', 'orderId': 3329388, 'orderListId': -1, 'clientOrderId': 'XIKWNA31hqIOoRJRtZ5ZKD', 'transactTime': 1781159735084, 'price': '70000.00000000', 'origQty': '0.01000000', 'executedQty': '0.00000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '0.00000000', 'status': 'NEW', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1781159735084, 'fills': [], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+[2026-06-11 12:05:46] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:46] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:46] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:46] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 12:05:46] [INFO    ] client.py:52 → BinanceClient initialised (Testnet: https://testnet.binance.vision)
+[2026-06-11 12:05:46] [INFO    ] orders.py:150 → Validating order inputs…
+[2026-06-11 12:05:46] [ERROR   ] orders.py:160 → Validation failed: Input validation failed:
+  • price: Price is required for STOP_MARKET orders.
+[2026-06-11 12:05:58] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:58] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:58] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:05:58] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 12:05:58] [INFO    ] client.py:52 → BinanceClient initialised (Testnet: https://testnet.binance.vision)
+[2026-06-11 12:05:58] [INFO    ] orders.py:150 → Validating order inputs…
+[2026-06-11 12:05:58] [ERROR   ] orders.py:160 → Validation failed: Input validation failed:
+  • price: Price is required for STOP_MARKET orders.
+[2026-06-11 12:06:30] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:06:30] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:06:30] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:06:30] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 12:06:30] [INFO    ] client.py:52 → BinanceClient initialised (Testnet: https://testnet.binance.vision)
+[2026-06-11 12:06:30] [INFO    ] orders.py:150 → Validating order inputs…
+[2026-06-11 12:06:30] [ERROR   ] orders.py:160 → Validation failed: Input validation failed:
+  • price: Price is required for STOP_MARKET orders.
+[2026-06-11 12:13:26] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:13:26] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:13:26] [INFO    ] logging_config.py:62 → Logger initialised. Log file → C:\Users\gsonu\Downloads\trading_bot\trading_bot\logs\trading_bot_20260611.log
+[2026-06-11 12:13:26] [INFO    ] cli.py:242 → Initialising Binance client…
+[2026-06-11 12:13:26] [INFO    ] client.py:52 → BinanceClient initialised (Testnet: https://testnet.binance.vision)
+[2026-06-11 12:13:26] [INFO    ] orders.py:150 → Validating order inputs…
+[2026-06-11 12:13:26] [INFO    ] orders.py:180 → Sending order: BUY STOP_MARKET BTCUSDT qty=0.01
+[2026-06-11 12:13:26] [INFO    ] client.py:171 → Placing BUY STOP_MARKET order → BTCUSDT qty=0.01 price=65000.0
+[2026-06-11 12:13:26] [DEBUG   ] client.py:71 → POST https://testnet.binance.vision/api/v3/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_LOSS_LIMIT', 'quantity': 0.01, 'price': 65000.0, 'stopPrice': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1781160206327}
+[2026-06-11 12:13:27] [DEBUG   ] client.py:85 → Response HTTP 200: {"symbol":"BTCUSDT","orderId":3330968,"orderListId":-1,"clientOrderId":"1k79L2ytHp2hkc7G0sMZow","transactTime":1781160207906}
+[2026-06-11 12:13:27] [INFO    ] client.py:177 → Order placed successfully. orderId=3330968 status=None
+[2026-06-11 12:13:27] [INFO    ] orders.py:199 → Order response: {'symbol': 'BTCUSDT', 'orderId': 3330968, 'orderListId': -1, 'clientOrderId': '1k79L2ytHp2hkc7G0sMZow', 'transactTime': 1781160207906}

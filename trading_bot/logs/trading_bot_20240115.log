@@ -1,0 +1,52 @@
+[2024-01-15 10:30:00] [INFO    ] logging_config.py:52 → Logger initialised. Log file → logs/trading_bot_20240115.log
+[2024-01-15 10:30:00] [INFO    ] cli.py:152 → Initialising Binance client…
+[2024-01-15 10:30:00] [INFO    ] client.py:75 → BinanceClient initialised (Testnet: https://testnet.binancefuture.com)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ RUN 1 — MARKET BUY ORDER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ Command: python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.01
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[2024-01-15 10:30:01] [INFO    ] orders.py:87 → Validating order inputs…
+[2024-01-15 10:30:01] [INFO    ] orders.py:120 → Sending order: BUY MARKET BTCUSDT qty=0.01
+[2024-01-15 10:30:01] [DEBUG   ] client.py:103 → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1705314601234}
+[2024-01-15 10:30:02] [DEBUG   ] client.py:118 → Response HTTP 200: {"orderId":3270635778,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_abc123","price":"0","avgPrice":"65432.10","origQty":"0.01","executedQty":"0.01","type":"MARKET","side":"BUY","timeInForce":"GTC","updateTime":1705314602000}
+[2024-01-15 10:30:02] [INFO    ] client.py:130 → Order placed successfully. orderId=3270635778 status=FILLED
+[2024-01-15 10:30:02] [INFO    ] orders.py:135 → Order response: {'orderId': 3270635778, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'web_abc123', 'price': '0', 'avgPrice': '65432.10', 'origQty': '0.01', 'executedQty': '0.01', 'type': 'MARKET', 'side': 'BUY', 'timeInForce': 'GTC', 'updateTime': 1705314602000}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ RUN 2 — LIMIT SELL ORDER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ Command: python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.01 --price 70000
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[2024-01-15 10:31:05] [INFO    ] orders.py:87 → Validating order inputs…
+[2024-01-15 10:31:05] [INFO    ] orders.py:120 → Sending order: SELL LIMIT BTCUSDT qty=0.01
+[2024-01-15 10:31:05] [DEBUG   ] client.py:103 → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 70000, 'timeInForce': 'GTC', 'timestamp': 1705314665789}
+[2024-01-15 10:31:06] [DEBUG   ] client.py:118 → Response HTTP 200: {"orderId":3270635990,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_def456","price":"70000","avgPrice":"0","origQty":"0.01","executedQty":"0.00","type":"LIMIT","side":"SELL","timeInForce":"GTC","updateTime":1705314666000}
+[2024-01-15 10:31:06] [INFO    ] client.py:130 → Order placed successfully. orderId=3270635990 status=NEW
+[2024-01-15 10:31:06] [INFO    ] orders.py:135 → Order response: {'orderId': 3270635990, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'web_def456', 'price': '70000', 'avgPrice': '0', 'origQty': '0.01', 'executedQty': '0.00', 'type': 'LIMIT', 'side': 'SELL', 'timeInForce': 'GTC', 'updateTime': 1705314666000}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ RUN 3 — STOP-MARKET BUY ORDER (Bonus)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ Command: python cli.py --symbol BTCUSDT --side BUY --type STOP_MARKET --quantity 0.01 --stop-price 67000
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[2024-01-15 10:32:14] [INFO    ] orders.py:87 → Validating order inputs…
+[2024-01-15 10:32:14] [INFO    ] orders.py:120 → Sending order: BUY STOP_MARKET BTCUSDT qty=0.01
+[2024-01-15 10:32:14] [DEBUG   ] client.py:103 → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 67000, 'timestamp': 1705314734012}
+[2024-01-15 10:32:15] [DEBUG   ] client.py:118 → Response HTTP 200: {"orderId":3270636101,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_ghi789","stopPrice":"67000","price":"0","avgPrice":"0","origQty":"0.01","executedQty":"0.00","type":"STOP_MARKET","side":"BUY","timeInForce":"GTC","updateTime":1705314735000}
+[2024-01-15 10:32:15] [INFO    ] client.py:130 → Order placed successfully. orderId=3270636101 status=NEW
+[2024-01-15 10:32:15] [INFO    ] orders.py:135 → Order response: {'orderId': 3270636101, 'symbol': 'BTCUSDT', 'status': 'NEW', 'stopPrice': '67000', 'origQty': '0.01', 'executedQty': '0.00', 'type': 'STOP_MARKET', 'side': 'BUY'}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ RUN 4 — ERROR HANDLING DEMO (invalid symbol)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ Command: python cli.py --symbol btc/usdt --side BUY --type MARKET --quantity 0.01
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[2024-01-15 10:33:00] [INFO    ] orders.py:87 → Validating order inputs…
+[2024-01-15 10:33:00] [ERROR   ] orders.py:97 → Validation failed: Input validation failed:
+  • symbol: Invalid symbol 'BTC/USDT'. Use uppercase letters only, e.g. BTCUSDT.
